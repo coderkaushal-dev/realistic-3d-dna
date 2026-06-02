@@ -1,0 +1,104 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background: radial-gradient(circle at center, #1a1e29 0%, #05070a 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    touch-action: none; 
+}
+
+#info-panel {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: rgba(15, 20, 28, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    color: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    width: 380px;
+    max-height: 75vh;
+    overflow-y: auto; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+    pointer-events: auto; 
+    box-sizing: border-box;
+    transition: opacity 0.3s ease;
+}
+
+#close-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-size: 24px;
+    cursor: pointer;
+    line-height: 1;
+    opacity: 0.7;
+    transition: 0.3s;
+}
+
+#close-btn:hover {
+    opacity: 1;
+    color: #ff4757;
+}
+
+#info-panel::-webkit-scrollbar {
+    width: 6px;
+}
+#info-panel::-webkit-scrollbar-thumb {
+    background: rgba(255,255,255,0.3);
+    border-radius: 3px;
+}
+
+#info-title {
+    margin-top: 0;
+    color: #00d2ff;
+    font-size: 24px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    padding-bottom: 12px;
+    padding-right: 20px;
+    letter-spacing: 0.5px;
+}
+
+#info-desc {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #d1d5db;
+}
+
+#info-desc strong {
+    color: #fff;
+    font-size: 15px;
+}
+
+@media (max-width: 768px) {
+    #info-panel {
+        top: auto;
+        bottom: 70px; 
+        left: 5%;
+        width: 90%;
+        max-height: 45vh; 
+        padding: 20px 15px;
+    }
+    #info-title {
+        font-size: 20px;
+    }
+}
+
+.ui-credit-inside { 
+    position: absolute; 
+    bottom: 20px; 
+    width: 100%; 
+    text-align: center; 
+    color: #666; 
+    font-size: 13px; 
+    z-index: 10; 
+    pointer-events: auto; 
+}
+.ui-credit-inside a { color: #fff; text-decoration: none; font-weight: bold; transition: 0.3s; }
+.ui-credit-inside a:hover { color: #00d2ff; }
+.heart-3d { display: inline-block; color: #ff0055; animation: pulse3d 1.5s infinite; filter: drop-shadow(0 0 5px #ff0055); }
+@keyframes pulse3d { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.2); } }
